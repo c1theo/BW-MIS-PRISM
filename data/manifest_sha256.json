@@ -1,0 +1,202 @@
+{
+  "3elt.graph": {
+    "bytes": 135486,
+    "sha256": "4c5e43cd32ea5eaf891175f860e10a446591ae50e42be2a0398072f694019bfa"
+  },
+  "C1000-9.graph": {
+    "bytes": 384764,
+    "sha256": "cd6b96934b61e647675fe07ab89566a0d63d0371e464c5de1e3e36aaef8d4f2e"
+  },
+  "C125-9.graph": {
+    "bytes": 4950,
+    "sha256": "f4203d260646799cfe9f568e3e5447273c9ae62811eec73ae38085222a976c3c"
+  },
+  "C2000-5.graph": {
+    "bytes": 8885336,
+    "sha256": "292b003e22097ab20dd076d9ef41ef0b9b424bb977f87a14c5de7f2925c097df"
+  },
+  "C2000-9.graph": {
+    "bytes": 1773988,
+    "sha256": "17b438de5fb5925246e807101c418cae4b54f698ed3bf0b8c00bc220b1fa790f"
+  },
+  "C250-9.graph": {
+    "bytes": 22441,
+    "sha256": "38537d30dd93d02eb8ca878c3f6ad9eb7ab6f721802c8d29ae2a56a49853a0f3"
+  },
+  "C500-9.graph": {
+    "bytes": 94006,
+    "sha256": "727fabfd88d4cca40e0014e234b0726e58dea4425d16915a7781e0f7178518dc"
+  },
+  "MANN-a27.graph": {
+    "bytes": 4940,
+    "sha256": "fc5b5e49091e0a7e1cb72de8b300eddf849e2fdd075e2089a5de7fc9f5be39e9"
+  },
+  "MANN-a45.graph": {
+    "bytes": 14608,
+    "sha256": "27ddc91aa19143a6095b2d7b839a9564cfca0f4715ec33de7d7d9b2b62549528"
+  },
+  "brock200-2.graph": {
+    "bytes": 69357,
+    "sha256": "25c2d7a5f960e21459c0913088130d65cc4e44db6f6ca86ec83bf474ced3ef5c"
+  },
+  "brock200-4.graph": {
+    "bytes": 47290,
+    "sha256": "cd4b32481b333628e102c069fb2988776ae771a95736ba77af4901df59354885"
+  },
+  "brock400-2.graph": {
+    "bytes": 149242,
+    "sha256": "1341ec67b57a160b6c6513171fd477c5f698a35f62ca9a1c26fcb1c96fe04bd9"
+  },
+  "brock400-4.graph": {
+    "bytes": 149390,
+    "sha256": "87349987dda9d2b887150383395569ab526703fc417e74043dc2a6b250f61691"
+  },
+  "brock800-2.graph": {
+    "bytes": 861360,
+    "sha256": "79dacfb38b610db028f6856f0bc824112a8dbf4db6c539cb69b9835be93d7d95"
+  },
+  "brock800-4.graph": {
+    "bytes": 865334,
+    "sha256": "d08cc37ff4b50c1228ec5197ad86af1d604ec657b1e2c0bd2dc5baf52ebcc99e"
+  },
+  "ca-AstroPh.graph": {
+    "bytes": 1990255,
+    "sha256": "6744eaee6eeb5ae708bc36ffea9e891900ac235f8447d07ac274a2f7825ea0b8"
+  },
+  "ca-CondMat.graph": {
+    "bytes": 983399,
+    "sha256": "2fbfca5392e788f4c2c8050d140013031ca28c069c5d677eb729ba451632ea29"
+  },
+  "ca-HepPh.graph": {
+    "bytes": 1079813,
+    "sha256": "715c43cea57a64645ba033b5b85788c16544e618e68541b7248d95c41c74290c"
+  },
+  "com-amazon.graph": {
+    "bytes": 12065057,
+    "sha256": "222cdb0162302fc9eed95c3ba375fd35266ea200e61a9561edf90c2cbe71d115"
+  },
+  "com-dblp.graph": {
+    "bytes": 13409448,
+    "sha256": "ab56e9eef3ef58ac633da683c165549bdf2843b96d994587ad60012eb8e25857"
+  },
+  "crack.graph": {
+    "bytes": 296645,
+    "sha256": "a8b8cbaba5ae943b5f55523afef8ab949fec91eac7d2667dcfc8b30c79b9067b"
+  },
+  "cs4.graph": {
+    "bytes": 506462,
+    "sha256": "3ee5bcb73b53f3eb0446d61c24f19e78953bfd4f528e3dd5e6b89845416dfdaa"
+  },
+  "email-Enron.graph": {
+    "bytes": 1837362,
+    "sha256": "1bbb6a885deb23254ab5bc7d34ec5ce3b60b44488077575c9a2aba4306c1d0ce"
+  },
+  "fe_4elt2.graph": {
+    "bytes": 341126,
+    "sha256": "b62c76899f5b64ea08e766485bd0f805ff433e0a3f99ac8188ee73524acfa349"
+  },
+  "fe_rotor.graph": {
+    "bytes": 7893682,
+    "sha256": "d0cfd4b79d5dc1815232bc4fbfa0ddbc9b4873a9c31423e4f9b836ceb273c713"
+  },
+  "fe_sphere.graph": {
+    "bytes": 539602,
+    "sha256": "e4fa316ee14d99c1df8fbe4a1725f30afdaff5150edb64764a881c449accb0f6"
+  },
+  "frb30-15-1.graph": {
+    "bytes": 133219,
+    "sha256": "7e153bc7f89fdc2db14c1141555f7973b9b7b6ba18429a283d27552fd57dc889"
+  },
+  "frb30-15-2.graph": {
+    "bytes": 134705,
+    "sha256": "612eac852d2de8ee05613c451a2b345e21dd4056723888f80131e6cc342791cc"
+  },
+  "frb35-17-1.graph": {
+    "bytes": 214094,
+    "sha256": "cc01f5a070aca41f3d50c60f9e61d3d2594654a27837fe59338fe40f2df11aa6"
+  },
+  "frb35-17-2.graph": {
+    "bytes": 211848,
+    "sha256": "4ec8c6aeef5cf2dd9078fa5431e872f9f2766c6917da625e905ad2d0bf55d0bc"
+  },
+  "frb40-19-1.graph": {
+    "bytes": 320457,
+    "sha256": "ba48189f7590c2f038f9aca9f11c16521c316bb32e0e24b5ac6f115d2c9e8083"
+  },
+  "frb40-19-2.graph": {
+    "bytes": 320233,
+    "sha256": "51c704b2c985df193107e50ebaab488d3681e766fd2d1523bdffd2766083a232"
+  },
+  "frb45-21-1.graph": {
+    "bytes": 461058,
+    "sha256": "52b203b6530233a3bc13c265ed1d7b75ddad08ad2418efee4294f7d7b972a280"
+  },
+  "frb45-21-2.graph": {
+    "bytes": 455047,
+    "sha256": "8b0efc9d67b8c18a8b658badcfbed60aaec5bf76e0e96c556135196f0d805c32"
+  },
+  "frb50-23-1.graph": {
+    "bytes": 639629,
+    "sha256": "1cb3010f388fa5b0ad042e49a0b05cce903c970c89a9783ba21f35825fb529bc"
+  },
+  "frb50-23-2.graph": {
+    "bytes": 654431,
+    "sha256": "3efcd98d94b37870c90a8abd394a11d53bc330d8ee833136e9b32d7a7c545135"
+  },
+  "frb53-24-1.graph": {
+    "bytes": 780776,
+    "sha256": "ba0ce847465f32533eec472881b2d46d35d74a4e1bf67736810d4f95dc3f3d0d"
+  },
+  "frb53-24-2.graph": {
+    "bytes": 780027,
+    "sha256": "5972a9e534792f3dd7235df67599d93deaab8b38b23171579b2409b098608f63"
+  },
+  "frb59-26-1.graph": {
+    "bytes": 1084988,
+    "sha256": "349504cb6a12b045ee34add37e60bffab6b218c2770ed8752dcff56c757c2860"
+  },
+  "frb59-26-2.graph": {
+    "bytes": 1081582,
+    "sha256": "5107658b12ec7944d189cbe4b4f984273054d091d63379e98eae4043ee09b7f7"
+  },
+  "frb59-26-3.graph": {
+    "bytes": 1073808,
+    "sha256": "0b8e2cec2b441594cbb92be1e0a03250a41b1726773e36ad19750b154cd7a25f"
+  },
+  "keller4.graph": {
+    "bytes": 34673,
+    "sha256": "5be00f43322b2da8c796a51da22377c3fa8a65f507c4e092ee0ab484e85db80d"
+  },
+  "keller5.graph": {
+    "bytes": 579502,
+    "sha256": "a0193cf635f5273eb95c30455f85e49bdf1cc7e04ced75313b0eee001d40bd29"
+  },
+  "keller6.graph": {
+    "bytes": 9634525,
+    "sha256": "b2e2842d9b245d601a00ba942d344a896e96b91905ec797f31e9a2d321870ed9"
+  },
+  "loc-gowalla.graph": {
+    "bytes": 11068769,
+    "sha256": "a37f22b891e99905dc67cd343458454de2fc761a4f57196cc19da5443491e5d3"
+  },
+  "p-hat1500-3.graph": {
+    "bytes": 2358220,
+    "sha256": "3998062cd0f685a3e0dc1dd1fc410999b56e765786585aae77f7682019dce6af"
+  },
+  "p-hat300-3.graph": {
+    "bytes": 83009,
+    "sha256": "34374b112d92269bc646b7d0365a76509f9ae834db8bce4874cd9514c5bbe975"
+  },
+  "p-hat700-3.graph": {
+    "bytes": 474044,
+    "sha256": "1ffc636071f865ad1dd5b066443c45057f60e927d679cfffe3799874e4cceba3"
+  },
+  "t60k.graph": {
+    "bytes": 1100239,
+    "sha256": "ae901c38d52070568d435a34ce64bd0fd2252fd7e357b1229d735e91a727eeca"
+  },
+  "wing.graph": {
+    "bytes": 1482391,
+    "sha256": "72cbca11a17a2231ae9c0a7c5faed8701a361d8800e954717a767cbdbc3be45c"
+  }
+}

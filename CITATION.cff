@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use BW-MIS-PRISM or these verified MIS/MVC certificates, please cite this work."
+title: "BW-MIS-PRISM: Native C++20/OpenMP Exact Graph Kernelization, Nemhauser-Trotter LP Persistence, Dynamic-Weight (1,2)/(2,3)-Swap Local Search, and Exact Konig Separator Recombination on 50 Official MIS/MVC Benchmarks"
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd, Birmingham, United Kingdom"
+date-released: 2026-12-26
+license: CC-BY-4.0
+repository-code: "https://github.com/c1theo/BW-MIS-PRISM"
+url: "https://bespokeworks.ai"

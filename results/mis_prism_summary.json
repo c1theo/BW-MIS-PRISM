@@ -1,0 +1,288 @@
+{
+  "benchmark": "Official BHOSLIB (15) + DIMACS Complements (20) + Walshaw Meshes (8) + Stanford SNAP Networks (7) = 50 Graphs",
+  "graphs_count": 50,
+  "total_runs_executed": 350,
+  "total_verified_runs": 350,
+  "zero_conflict_rate_pct": 100.0,
+  "certs_verified_on_disk": 50,
+  "ablation_arms": {
+    "greedy_mindeg": {
+      "count": 50,
+      "verified": 50,
+      "sum_mis": 582022,
+      "sum_mis_bks_35": 1727,
+      "sum_bks_35": 1883,
+      "mean_pct_of_bks_35": 88.607,
+      "mean_pct_of_best_50": 91.813,
+      "bks_matched_35": 4,
+      "strict_bks_beats": 0,
+      "proven_exact_kernel": 0,
+      "total_swaps_12": 0,
+      "total_swaps_23": 0,
+      "total_recomb_calls": 0,
+      "total_recomb_wins": 0
+    },
+    "ls_nokernel": {
+      "count": 50,
+      "verified": 50,
+      "sum_mis": 582796,
+      "sum_mis_bks_35": 1814,
+      "sum_bks_35": 1883,
+      "mean_pct_of_bks_35": 95.432,
+      "mean_pct_of_best_50": 96.701,
+      "bks_matched_35": 13,
+      "strict_bks_beats": 0,
+      "proven_exact_kernel": 0,
+      "total_swaps_12": 722424,
+      "total_swaps_23": 15108,
+      "total_recomb_calls": 0,
+      "total_recomb_wins": 0
+    },
+    "kernel_ls_noevo": {
+      "count": 50,
+      "verified": 50,
+      "sum_mis": 583379,
+      "sum_mis_bks_35": 1814,
+      "sum_bks_35": 1883,
+      "mean_pct_of_bks_35": 95.432,
+      "mean_pct_of_best_50": 96.721,
+      "bks_matched_35": 13,
+      "strict_bks_beats": 0,
+      "proven_exact_kernel": 4,
+      "total_swaps_12": 984729,
+      "total_swaps_23": 35251,
+      "total_recomb_calls": 0,
+      "total_recomb_wins": 0
+    },
+    "bw_mis_prism": {
+      "count": 50,
+      "verified": 50,
+      "sum_mis": 583416,
+      "sum_mis_bks_35": 1816,
+      "sum_bks_35": 1883,
+      "mean_pct_of_bks_35": 95.699,
+      "mean_pct_of_best_50": 96.932,
+      "bks_matched_35": 14,
+      "strict_bks_beats": 0,
+      "proven_exact_kernel": 4,
+      "total_swaps_12": 948234,
+      "total_swaps_23": 36082,
+      "total_recomb_calls": 31173,
+      "total_recomb_wins": 6
+    }
+  },
+  "ablation_paired": {
+    "bw_vs_greedy": {
+      "n": 50,
+      "wins": 42,
+      "ties": 8,
+      "losses": 0,
+      "total_vertices_gained": 1394,
+      "mean_rel_gain_pct": 6.1976,
+      "wilcoxon_p": 1.4661366521550694e-08
+    },
+    "bw_vs_ls_nokernel": {
+      "n": 50,
+      "wins": 16,
+      "ties": 27,
+      "losses": 7,
+      "total_vertices_gained": 620,
+      "mean_rel_gain_pct": 0.4126,
+      "wilcoxon_p": 0.008556896956770001
+    },
+    "bw_vs_kernel_noevo": {
+      "n": 50,
+      "wins": 10,
+      "ties": 31,
+      "losses": 9,
+      "total_vertices_gained": 37,
+      "mean_rel_gain_pct": 0.3929,
+      "wilcoxon_p": 0.5125289382681366
+    },
+    "kernel_noevo_vs_ls_nokernel": {
+      "n": 50,
+      "wins": 9,
+      "ties": 39,
+      "losses": 2,
+      "total_vertices_gained": 583,
+      "mean_rel_gain_pct": 0.0197,
+      "wilcoxon_p": 0.0634765625
+    }
+  },
+  "deep_arms": {
+    "ls_nokernel": {
+      "count": 50,
+      "verified": 50,
+      "sum_mis": 583445,
+      "sum_mis_bks_35": 1843,
+      "sum_bks_35": 1883,
+      "mean_pct_of_bks_35": 97.662,
+      "mean_pct_of_best_50": 98.337,
+      "bks_matched_35": 16,
+      "strict_bks_beats": 0,
+      "proven_exact_kernel": 0,
+      "total_swaps_12": 10922222,
+      "total_swaps_23": 193479,
+      "total_recomb_calls": 0,
+      "total_recomb_wins": 0
+    },
+    "kernel_ls_noevo": {
+      "count": 50,
+      "verified": 50,
+      "sum_mis": 583863,
+      "sum_mis_bks_35": 1844,
+      "sum_bks_35": 1883,
+      "mean_pct_of_bks_35": 97.698,
+      "mean_pct_of_best_50": 98.371,
+      "bks_matched_35": 16,
+      "strict_bks_beats": 0,
+      "proven_exact_kernel": 4,
+      "total_swaps_12": 15133263,
+      "total_swaps_23": 476467,
+      "total_recomb_calls": 0,
+      "total_recomb_wins": 0
+    },
+    "bw_mis_prism": {
+      "count": 50,
+      "verified": 50,
+      "sum_mis": 583929,
+      "sum_mis_bks_35": 1831,
+      "sum_bks_35": 1883,
+      "mean_pct_of_bks_35": 96.792,
+      "mean_pct_of_best_50": 97.749,
+      "bks_matched_35": 16,
+      "strict_bks_beats": 0,
+      "proven_exact_kernel": 4,
+      "total_swaps_12": 14604907,
+      "total_swaps_23": 492615,
+      "total_recomb_calls": 465949,
+      "total_recomb_wins": 1121
+    }
+  },
+  "deep_paired": {
+    "bw_vs_ls_nokernel": {
+      "n": 50,
+      "wins": 10,
+      "ties": 32,
+      "losses": 8,
+      "total_vertices_gained": 484,
+      "mean_rel_gain_pct": -0.5966,
+      "wilcoxon_p": 0.0901783687315092
+    },
+    "bw_vs_kernel_noevo": {
+      "n": 50,
+      "wins": 5,
+      "ties": 35,
+      "losses": 10,
+      "total_vertices_gained": 66,
+      "mean_rel_gain_pct": -0.6317,
+      "wilcoxon_p": 0.8861952055492974
+    }
+  },
+  "deep_by_family": {
+    "BHOSLIB": {
+      "graphs": 15,
+      "bw_sum_mis": 652,
+      "nok_sum_mis": 655,
+      "noevo_sum_mis": 655,
+      "mean_kernel_red_pct": 0.0,
+      "proven_exact_count": 0,
+      "vs_ls_nokernel": {
+        "n": 15,
+        "wins": 1,
+        "ties": 10,
+        "losses": 4,
+        "total_vertices_gained": -3,
+        "mean_rel_gain_pct": -0.3548,
+        "wilcoxon_p": 0.375
+      },
+      "vs_kernel_noevo": {
+        "n": 15,
+        "wins": 1,
+        "ties": 10,
+        "losses": 4,
+        "total_vertices_gained": -3,
+        "mean_rel_gain_pct": -0.3548,
+        "wilcoxon_p": 0.375
+      }
+    },
+    "DIMACS_COMPLEMENT": {
+      "graphs": 20,
+      "bw_sum_mis": 1179,
+      "nok_sum_mis": 1188,
+      "noevo_sum_mis": 1189,
+      "mean_kernel_red_pct": 0.0,
+      "proven_exact_count": 0,
+      "vs_ls_nokernel": {
+        "n": 20,
+        "wins": 0,
+        "ties": 16,
+        "losses": 4,
+        "total_vertices_gained": -9,
+        "mean_rel_gain_pct": -1.2783,
+        "wilcoxon_p": 0.125
+      },
+      "vs_kernel_noevo": {
+        "n": 20,
+        "wins": 0,
+        "ties": 16,
+        "losses": 4,
+        "total_vertices_gained": -10,
+        "mean_rel_gain_pct": -1.3432,
+        "wilcoxon_p": 0.125
+      }
+    },
+    "WALSHAW_MESH": {
+      "graphs": 8,
+      "bw_sum_mis": 99346,
+      "nok_sum_mis": 99221,
+      "noevo_sum_mis": 99267,
+      "mean_kernel_red_pct": 13.52,
+      "proven_exact_count": 1,
+      "vs_ls_nokernel": {
+        "n": 8,
+        "wins": 6,
+        "ties": 2,
+        "losses": 0,
+        "total_vertices_gained": 125,
+        "mean_rel_gain_pct": 0.1025,
+        "wilcoxon_p": 0.03125
+      },
+      "vs_kernel_noevo": {
+        "n": 8,
+        "wins": 4,
+        "ties": 2,
+        "losses": 2,
+        "total_vertices_gained": 79,
+        "mean_rel_gain_pct": 0.0751,
+        "wilcoxon_p": 0.15625
+      }
+    },
+    "SNAP_REAL": {
+      "graphs": 7,
+      "bw_sum_mis": 482752,
+      "nok_sum_mis": 482381,
+      "noevo_sum_mis": 482752,
+      "mean_kernel_red_pct": 99.48,
+      "proven_exact_count": 3,
+      "vs_ls_nokernel": {
+        "n": 7,
+        "wins": 3,
+        "ties": 4,
+        "losses": 0,
+        "total_vertices_gained": 371,
+        "mean_rel_gain_pct": 0.0337,
+        "wilcoxon_p": 0.25
+      },
+      "vs_kernel_noevo": {
+        "n": 7,
+        "wins": 0,
+        "ties": 7,
+        "losses": 0,
+        "total_vertices_gained": 0,
+        "mean_rel_gain_pct": 0.0,
+        "wilcoxon_p": 1.0
+      }
+    }
+  }
+}
